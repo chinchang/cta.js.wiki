@@ -1,9 +1,9 @@
-###v0.3.0 (April 4th 2015)
+###[v0.3.0](https://github.com/chinchang/cta.js/releases/tag/v0.3.0) (April 4th 2015)
 - Add support for latest Safari and Firefox :) [#4](../../issues/4)
 
-###v0.2.0 (April 3rd 2015)
+###[v0.2.0](https://github.com/chinchang/cta.js/releases/tag/v0.2.0) (April 3rd 2015)
 - Fix for mobile Chrome. [#2](../../issues/2)
 - [ **dev** ] Add JSHint to project. [#1](../../issues/1) (Thanks [nalin_c](https://github.com/nalinc))
 
-###v0.1.0 (March 31st 2015)
+###[v0.1.0](https://github.com/chinchang/cta.js/releases/tag/v0.1.0) (March 31st 2015)
 - Initial release with only Google Chrome support
